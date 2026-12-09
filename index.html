@@ -4,17 +4,22 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>PIZZA</title>
-<link rel="stylesheet" href="css/index.css"
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-B/GM4XqrwHnWXNOWMbloTmrYXZg10cakYGmpfsR/bbzQ6JAJI4ihuyADKLnBgrCe" crossorigin="anonymous">
+
+<link rel="stylesheet" href="css/index.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
 </head>
 <body>
     <header id="header">
         <img class="logo" src="imagenes 2026 front/logotipo.webp" alt="Logotipo">
-    <h1>Pizza</h1> 
+    <h1 class="titulopizza">Pizza</h1> 
    <div class="sociales">
-    <a href="https://www.paulinacocina.net/masa-para-pizza/21499"><button>receta para hacer la masa</button></a>
-    <a href="https://www.paginasamarillas.com.ar/b/pizzerias/san-miguel-buenos-aires"><button>pizzerias en San Miguel</button></a>
-    <a href="https://www.paulinacocina.net/tipos-de-pizza-las-10-mejores-pizzas-del-mundo/10534"><button>Mejores pizzas</button></a>
-    <a href="https://www.lovefood.com/gallerylist/356823/ni-pia-ni-championes-los-31-sabores-de-pizza-ms-raros-del-mundo-te-at"><button>las pizzas más RARAS del mundo</button></a>
+    <a target="_blank" href="https://www.paulinacocina.net/masa-para-pizza/21499"><button>receta para hacer la masa</button></a>
+    <a target="_blank" href="https://www.paginasamarillas.com.ar/b/pizzerias/san-miguel-buenos-aires"><button>pizzerias en San Miguel</button></a>
+    <a target="_blank" href="https://www.paulinacocina.net/tipos-de-pizza-las-10-mejores-pizzas-del-mundo/10534"><button>Mejores pizzas</button></a>
+    <a target="_blank" href="https://www.lovefood.com/gallerylist/356823/ni-pia-ni-championes-los-31-sabores-de-pizza-ms-raros-del-mundo-te-at"><button>las pizzas más RARAS del mundo</button></a>
     <img class="whatsapp" src="imagenes 2026 front/whatsapp.jpg" alt="whatsapp">
    <a target="_blank"  href="https://www.youtube.com/?app=desktop&hl=es">  <img class="youtube" src="imagenes 2026 front/youtube.png" alt="youtube"></a>
 
@@ -22,55 +27,142 @@
     </div> 
     </header>
 <nav>
-<a target="_blank" href="https://poki.com/es/g/papas-pizzeria">Pizza Digital</a>
+  
+<a target="_blank" href="https://poki.com/es/g/papas-pizzeria"><button>Pizza Digital</button> </a>
 
 <a href="contactos.html"><button type="button" name="button">Contactos</button></a>
 
 <a href="#footer"><img class="archivo" src="imagenes 2026 front/contactos.png" alt="contactos"></a>
+
+<button  onclick="bienvenida()">info del sitio</button>
+
+ <button id="boton-tema">Fondo oscuro</button>
 </nav>
 
 
-    <p>La pizza es un plato hecho con una masa plana, habitualmente circular, elaborada con harina de trigo, levadura, agua y sal (a veces aceite de oliva) que tradicionalmente se cubre con salsa de tomate y mozzarella y se hornea a temperatura alta en un horno de leña. Se venden en pizzerías y las elaboran pizzeros (pizzaioli en italiano). Aunque se considera que su origen está en la gastronomía italiana, específicamente la napolitana, su consumo se extiende a casi todos los países del mundo, donde hay variantes locales que incorporan distintos ingredientes para cubrir la masa. Junto con la hamburguesa, la pizza está considerada la comida más difundida del mundo, como consecuencia de la diáspora italiana que se estableció en América a lo largo del siglo XX principalmente en Nueva York, Buenos Aires o Chicago.</p>
-    <h2>Hacer una pizza</h2>
-    <h2 class="verde">ingredientes</h2>
+<main class="contenedor-principal">
+  <!-- Sección izquierda -->
+  <section class="seccion-principal">
+    <div class="ingredientes">
+      <h2 class="verde">Ingredientes</h2>
     <ul>
-        <li>Harina</li>
-        <li>huevos</li>
-        <li>levadura</li>
-        <li>aceite</li>
-        <li>salsa de tomate</li>
-        <li>queso</li>
+        <li>1 kg de Harina</li>
+        <li>600 ml de Agua </li>
+        <li>15 g de levadura</li>
+        <li>30 ml de aceite</li>
+        <li>400 g de salsa de tomate</li>
+        <li>200 g queso</li>
+        <li>15 g de Sal</li>
     </ul>
     <br>
-    <img class="pizza" src="imagenes 2026 front/pizza.jpg" alt="pizza">
-    <br>
-    <h2 class="azul">Preparación</h2>
-    <ol>
-        <li>Mezclar la harina, los huevos y la levadura</li>
-        <li>amasar</li>
-        <li>Dejar leudar</li>
-        <li>Hacer bollos con la masa</li>
-        <li>poner aceite en una bandeja circular y poner la masa </li> 
-        <li>poner la salsa de tomate</li>
+    </div>
+    <div class="preparacion">
+      <h2 class="azul" >Preparación</h2>
+      <ol>
+        <li>Mezclar la harina, el aceite, agua y la levadura</li>
+        <li>amasar hasta lograr un bollo</li>
+        <li>Tapar y dejar leudar hasta que duplique su tamaño</li>
+        <li>Estirar la masa</li>
+        <li>poner en una bandeja circular con la salsa </li> 
         <li>pre-hornear unos 5 minutos</li>
         <li>poner el queso en trozos</li>
         <li>meter al horno</li>
         <li>listoooo</li>
     </ol>
+    </div>
+    <div class="contenedor-fotos">
+      <div class="foto">
+        <img class="pizza" src="imagenes 2026 front/pizza.jpg" alt="pizza">
+      </div>
+      <div class="foto">
+       
+      </div>
+    </div>
+  </section>
+
+  <!-- Sección derecha (Barra lateral) -->
+  <aside class="barra-lateral">
+    <div class="videos">
+       <iframe width="560" height="315" src="https://www.youtube.com/embed/MjmjAi_eqgc?si=al0-I7dA5-CbxTCP&amp;start=3" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+    </div>
+    <div class="videos">
+      <iframe width="560" height="315" src="https://www.youtube.com/embed/MjmjAi_eqgc?si=al0-I7dA5-CbxTCP&amp;start=3" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </div>
+    <div class="videos">
+ <iframe width="560" height="315" src="https://www.youtube.com/embed/MjmjAi_eqgc?si=al0-I7dA5-CbxTCP&amp;start=3" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+      </div>
+  </aside>
+</main>
+
+
+    <section class="tarjetas">
+<div class="container">
+<div class="row">
+<div class="receta1 sm:col-12  md:col-6 lg:col-3">
+  <section class="card" >
+    <img src="./imagenes 2026 front/Pizza-Roquefort.png" class="card-img-top" alt="...">
+    <div class="card-body">
+      <h4 class="card-title">Pizza</h4>
+      <p class="card-text">Como hacer una pizza de roquefort.</p>
+      <a target="_blank"   href="https://youtu.be/L6Z2Gvro5so?si=JEdjy3uTSXaa27i5" class="btn-solid theme-primary">ir a la receta</a>
+    </div>
+  </section>
+</div>
+<div class="receta2 sm:col-12  md:col-6 lg:col-3">
+  <section class="card" >
+    <img src="./imagenes 2026 front/pizza napolitana.jpg" class="card-img-top" alt="...">
+    <div class="card-body">
+      <h4 class="card-title">Pizza</h4>
+      <p class="card-text">como hacer una pizza napolitana.</p>
+      <a target="_blank" href="https://youtu.be/VYtjBluYNQU?si=jiULYZ2mDOXRAAD2" class="btn-solid theme-primary">ir a la receta</a>
+    </div>
+  </section>
+</div>
+<div class="receta3 sm:col-12  md:col-6 lg:col-3 ">
+  <section class="card" >
+    <img src="./imagenes 2026 front/pizza fugazzeta.jpg" class="card-img-top" alt="...">
+    <div class="card-body">
+      <h4 class="card-title">Pizza</h4>
+      <p class="card-text">como hacer una pizza de fugazzeta.</p>
+      <a target="_blank" href="https://youtu.be/1k2vHejpVzU?si=PZFAMHVvc-l2gpN-" class="btn-solid theme-primary">ir a la receta</a>
+    </div>
+  </section>
+</div>
+<div class="sm:col-12  md:col-6 lg:col-3">
+  <section class="card" >
+    <img src="./imagenes 2026 front/pizza chicago.png" class="card-img-top" alt="...">
+    <div class="card-body">
+      <h4 class="card-title">Pizza</h4>
+      <p class="card-text">como hacer una pizza chicago.</p>
+      <a target="_blank" href="https://youtu.be/2PIIRn8sBlo?si=o0EM6TRahAh99TTJ" class="btn-solid theme-primary">ir a la receta</a>
+    </div>
+  </section>
+
+    
+    <br>
+    
+   
     <footer id="footer">
         <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3286.295990774596!2d-58.71129282065429!3d-34.546060399999995!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95bcbdff58f061ad%3A0x55630549a96d4f56!2sVERNE%20Bistro%2C%20Pizza%20%26%20Brunch!5e0!3m2!1ses!2sar!4v1790289464567!5m2!1ses!2sar" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
-    
+    <br>
  <img class="whatsapp" src="imagenes 2026 front/whatsapp.jpg" alt="whatsapp">
 
  <a target="_blank" href="https://www.youtube.com/?app=desktop&hl=es">  <img class="youtube" src="imagenes 2026 front/youtube.png" alt="youtube"></a>
    
 <p class="infodeldesarrollador">Me gusta la pizza</p>
 <br>
-        <iframe width="560" height="315" src="https://www.youtube.com/embed/MjmjAi_eqgc?si=al0-I7dA5-CbxTCP&amp;start=3" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+       
 <br>
     <audio controls src="sonidos 2026 front/Spider-Man 2 The Game Pizza Theme.mp3"></audio>
 
     <a href="#header">Ir al inicio</a>
+
+    <button onclick="Creditos()">info del desarrollador</button>
     </footer>
+  
+    <script src="./js/script.js">
+
+    </script>
 </body>
 </html>
